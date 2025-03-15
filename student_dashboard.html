@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KIIT SAP Portal - Student Dashboard</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <h2>Student Dashboard</h2>
+        <div id="student-details">
+            <p>Name: <span id="student-name"></span></p>
+            <p>Course: <span id="student-course"></span></p>
+            <p>Year: <span id="student-year"></span></p>
+        </div>
+        <div class="dashboard-options">
+            <h3>Options:</h3>
+            <ul>
+                <li><a href="#">View Attendance Details</a></li>
+                <li><a href="#">View Fees Details</a></li>
+                <li><a href="#">View Academic Performance</a></li>
+                <li><a href="#">View Mentor Details</a></li>
+                <li><a href="#">View Subjects</a></li>
+                <li><a href="#">View Syllabus</a></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+        // Retrieve student data from local storage
+        const studentData = JSON.parse(localStorage.getItem('studentData'));
+
+        // Display student details
+        if (studentData) {
+            document.getElementById('student-name').innerText = studentData.name;
+            document.getElementById('student-course').innerText = studentData.course;
+            document.getElementById('student-year').innerText = studentData.year;
+        } else {
+            // Handle case where student data is not found
+            document.getElementById('student-details').innerHTML = '<p>Student data not found.</p>';
+        }
+    </script>
+</body>
+</html>

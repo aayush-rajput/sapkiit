@@ -1,0 +1,155 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('kiit3.webp') top center no-repeat; /* kiit3.webp background */
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Use full page height */
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    width: 80%; /* Use more of the page width */
+    max-width: 1000px; /* Limit maximum width */
+    text-align: center;
+}
+
+.login-container h2 {
+    color: #32CD32; /* LimeGreen heading */
+    margin-bottom: 10px;
+    font-size: 2.4em;
+    text-align: center; /* Center the heading */
+    width: 100%; /* Make heading span full width */
+}
+
+.login-container p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 10px;
+    color: #555; /* Gray label */
+    font-weight: 500;
+    font-size: 1.1em;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    margin-top: 5px;
+    color: #333; /* Dark gray text */
+}
+
+button {
+    background-color: #007bff; /* Blue button */
+    color: #fff; /* White text */
+    padding: 16px 24px;
+    border: none;
+    border-radius: 25px; /* Rounded corners */
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+    margin-top: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+    width: 100%; /* Full width button */
+}
+
+button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Style for the link */
+.login-container p a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-container p a:hover {
+    text-decoration: underline;
+}
+
+/* Adjustments for the buttons in the forms */
+#login-form button {
+    width: auto;
+    display: block;
+    margin: 15px auto 0;
+}
+
+/* Dashboard Styles */
+.dashboard-container {
+    background-color: #fff; /* White background */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.dashboard-container h2 {
+    color: #333; /* Dark gray heading */
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 2.4em;
+}
+
+#staff-details,
+#student-details {
+    margin-bottom: 25px;
+    color: #555; /* Gray text */
+    font-size: 1.1em;
+}
+
+#staff-details p,
+#student-details p {
+    margin-bottom: 10px;
+}
+
+.dashboard-options h3 {
+    color: #333; /* Dark gray heading */
+    margin-bottom: 20px;
+    font-size: 1.6em;
+}
+
+.dashboard-options ul {
+    list-style: none;
+    padding: 0;
+}
+
+.dashboard-options li {
+    margin-bottom: 15px;
+}
+
+.dashboard-options a {
+    color: #007bff; /* Blue link */
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.dashboard-options a:hover {
+    color: #0056b3; /* Darker blue on hover */
+}
